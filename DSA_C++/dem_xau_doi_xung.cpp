@@ -21,6 +21,8 @@ OUTPUT
 Giải thích
 7 chuỗi con đối xứng là: d, s, k, j, k, d, kjk.*/
 
+
+// cách 1: Brute force: duyệt tất cả các chuỗi con và kiểm tra xem chúng có phải là chuỗi đối xứng hay không. Độ phức tạp thời gian: O(n^3), trong đó n là độ dài của chuỗi S.
 #include <iostream>
 #include <string>
 using namespace std;
